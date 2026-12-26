@@ -10,6 +10,7 @@ A small, fast Windows IDE for C/C++, built directly on Win32. About 100 ms media
 [Website](https://prestoide.wheatbread.dev/) · [Repository](https://github.com/wheatBread1306/PrestoIDE)
 
 ### 🎧 Audio
+- **[Lodestone](https://github.com/wheatBread1306/Lodestone)**: a spectral pitch-correction effect that snaps each partial to a key or held MIDI notes
 - **[Dispenser](https://github.com/wheatBread1306/Dispenser)**: a stereo phase disperser with AVX2-parallel all-pass filters
 - **[juce-webgpu](https://github.com/wheatBread1306/juce-webgpu)**: WebGPU rendering inside JUCE components
 - **[BrickBreakerVST](https://github.com/wheatBread1306/BrickBreakerVST)**: a block breaker inside a VST3, played with the MIDI pitch wheel
